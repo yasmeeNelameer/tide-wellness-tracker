@@ -1,0 +1,228 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>TIDE — Your Day, in Rhythm</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@300;400;500;600;700;800&family=Playfair+Display:ital,wght@0,400..900;1,400..900&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <div class="sky-bg" id="skyBg"></div>
+    <header class="site">
+        <nav class="wrap">
+            <a href="#top" class="logo">TIDE<span>.</span></a>
+            <div class="nav-links">
+                <a href="#rhythm">Dashboard</a>
+                <a href="#features">Metric Overview</a>
+                <a href="#footer">Access</a>
+            </div>
+            <button class="menu-btn" id="menuBtn" aria-label="Toggle Menu">Menu</button>
+            <a href="#footer" class="nav-cta">Sign Up</a>
+        </nav>
+        
+        <div class="mobile-menu" id="mobileMenu">
+            <a href="#rhythm">Dashboard</a>
+            <a href="#features">Metric Overview</a>
+            <a href="#footer">Access</a>
+        </div>
+    </header>
+
+    <main id="top">
+        
+        <section class="hero" id="rhythm">
+            <div class="wrap">
+                <div class="hero-layout">
+                    
+                    <div class="hero-inner">
+                        <span class="badge-premium">✦ Next-Gen Wellness Tracker</span>
+                        <h1 class="headline">The three things your body asks for, <span>every single day.</span></h1>
+                        <p class="hero-sub">Water when you wake, movement somewhere in the middle, rest when the light goes. Tide keeps quiet track of all three — no streaks to protect, no calories to count, no guilt if you miss a day.</p>
+                        <div class="hero-ctas">
+                            <a href="#footer" class="cta-primary">Claim Early Access</a>
+                            <a href="#features" class="cta-secondary">Explore Mechanics</a>
+                        </div>
+                    </div>
+
+                    <div class="dashboard-panel glass-card" id="rhythmPanel">
+                        <div class="rings-svg-wrap">
+                            <svg width="280" height="280" viewBox="0 0 280 280">
+                                <defs>
+                                    
+                                    <linearGradient id="waterGrad" x1="0%" y1="0%" x2="100%" y2="100%">
+                                        <stop offset="0%" stop-color="#00f0ff" />
+                                        <stop offset="100%" stop-color="#0072ff" />
+                                    </linearGradient>
+                                    <linearGradient id="moveGrad" x1="0%" y1="0%" x2="100%" y2="100%">
+                                        <stop offset="0%" stop-color="#ff5b8c" />
+                                        <stop offset="100%" stop-color="#ff1744" />
+                                    </linearGradient>
+                                    <linearGradient id="restGrad" x1="0%" y1="0%" x2="100%" y2="100%">
+                                        <stop offset="0%" stop-color="#9d50ff" />
+                                        <stop offset="100%" stop-color="#651fff" />
+                                    </linearGradient>
+                                </defs>
+                                
+                                
+                                <circle cx="140" cy="140" r="110" fill="none" stroke="rgba(255,255,255,0.03)" stroke-width="12" />
+                                <circle cx="140" cy="140" r="90" fill="none" stroke="rgba(255,255,255,0.03)" stroke-width="12" />
+                                <circle cx="140" cy="140" r="70" fill="none" stroke="rgba(255,255,255,0.03)" stroke-width="12" />
+
+                                
+                                
+                                <circle id="ringWater" cx="140" cy="140" r="110" fill="none" stroke="url(#waterGrad)" stroke-width="12" 
+                                        stroke-linecap="round" transform="rotate(-90 140 140)" />
+                                
+                                <circle id="ringMove" cx="140" cy="140" r="90" fill="none" stroke="url(#moveGrad)" stroke-width="12" 
+                                        stroke-linecap="round" transform="rotate(-90 140 140)" />
+                                
+                                <circle id="ringRest" cx="140" cy="140" r="70" fill="none" stroke="url(#restGrad)" stroke-width="12" 
+                                        stroke-linecap="round" transform="rotate(-90 140 140)" />
+                            </svg>
+                            <div class="rings-center-text">
+                                <h2 id="totalScore">0%</h2>
+                                <p>Optimal</p>
+                            </div>
+                        </div>
+                        <div class="rhythm-labels" style="width:100%;">
+                            <div>💧 Morning<small id="waterVal">0%</small></div>
+                            <div>🚶 Midday<small id="moveVal">0%</small></div>
+                            <div>🌙 Evening<small id="restVal">0%</small></div>
+                        </div>
+                    </div>
+
+                </div>
+            </div>
+        </section>
+
+        
+        <section class="features" id="features">
+            <div class="wrap">
+                <div class="section-head">
+                    <h2>Advanced Habit Diagnostics.</h2>
+                    <p>Track water, movement, and sleep through active dashboards without data overload.</p>
+                </div>
+                
+                <div class="cards-grid" id="cardsGrid">
+                    <article class="card glass-card card-hydration" id="cardHydration">
+                        <div class="card-top">
+                            <span class="icon">💧</span>
+                            <span class="card-progress-val">80%</span>
+                        </div>
+                        <div class="card-middle">
+                            <h3>Hydration Nudges</h3>
+                            <p>Light touch water reminders designed around your natural circadian cycle. Log in one-tap.</p>
+                        </div>
+                        <div class="card-bar">
+                            <div class="card-bar-fill" style="width: 0%;" data-width="80%"></div>
+                        </div>
+                    </article>
+                    
+                    <article class="card glass-card card-movement" id="cardMovement">
+                        <div class="card-top">
+                            <span class="icon">🚶</span>
+                            <span class="card-progress-val">65%</span>
+                        </div>
+                        <div class="card-middle">
+                            <h3>Activity Tracking</h3>
+                            <p>No steps or calories to count. Just a record of when and how you moved, optimized to feel organic.</p>
+                        </div>
+                        <div class="card-bar">
+                            <div class="card-bar-fill" style="width: 0%;" data-width="65%"></div>
+                        </div>
+                    </article>
+                    
+                    <article class="card glass-card card-rest" id="cardRest">
+                        <div class="card-top">
+                            <span class="icon">🌙</span>
+                            <span class="card-progress-val">90%</span>
+                        </div>
+                        <div class="card-middle">
+                            <h3>Rest Cycles</h3>
+                            <p>A smart wind-down pattern tailored around your actual sleeping schedule, not a fixed calendar.</p>
+                        </div>
+                        <div class="card-bar">
+                            <div class="card-bar-fill" style="width: 0%;" data-width="90%"></div>
+                        </div>
+                    </article>
+                </div>
+            </div>
+        </section>
+
+        
+        <section class="why">
+            <div class="wrap">
+                <div class="why-panel glass-card">
+                    <div class="why-item">
+                        <h4>No streaks to lose sleep over</h4>
+                        <p>Miss a day and Tide just picks up tomorrow — no broken chains, no red numbers.</p>
+                    </div>
+                    <div class="why-item">
+                        <h4>No calories, no macros</h4>
+                        <p>We track whether you moved, not what you ate. That's a different app, on purpose.</p>
+                    </div>
+                    <div class="why-item">
+                        <h4>Built around your day, not a plan</h4>
+                        <p>No 12-week programs. Just three things, every day, for as long as you want them.</p>
+                    </div>
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <footer class="site" id="footer">
+        <div class="wrap">
+            <div class="foot-top">
+                <div class="foot-brand">
+                    <a href="#top" class="logo">TIDE<span>.</span></a>
+                    <p>Water, movement, rest. Tracked gently, kept simple.</p>
+                </div>
+                <form class="foot-form" id="earlyAccessForm">
+                    <input type="email" placeholder="Your email address" aria-label="Email address" required />
+                    <button type="submit">Submit</button>
+                </form>
+            </div>
+            
+            <div class="foot-cols">
+                <div>
+                    <h5>Product</h5>
+                    <ul>
+                        <li><a href="#rhythm">Dashboard</a></li>
+                        <li><a href="#features">Metric Overview</a></li>
+                    </ul>
+                </div>
+                <div>
+                    <h5>Support</h5>
+                    <ul>
+                        <li><a href="#">Help Center</a></li>
+                        <li><a href="#">Contact</a></li>
+                    </ul>
+                </div>
+                <div>
+                    <h5>Company</h5>
+                    <ul>
+                        <li><a href="#">About</a></li>
+                        <li><a href="#">Privacy</a></li>
+                    </ul>
+                </div>
+                <div>
+                    <h5>Follow</h5>
+                    <ul>
+                        <li><a href="#">Instagram</a></li>
+                        <li><a href="#">Threads</a></li>
+                    </ul>
+                </div>
+            </div>
+            
+            <div class="foot-bottom">
+                <span>© 2026 Tide. All rights reserved.</span>
+                <span>Not a substitute for medical advice.</span>
+            </div>
+        </div>
+    </footer>
+        <script src="script.js"></script>
+</body>
+</html>
